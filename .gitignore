@@ -1,0 +1,22 @@
+# Compiled binaries & build artifacts
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+*.asm
+host_test_tools/host_sim_atom_v11
+.pio/
+
+# Python virtual environments, caches & bundled wheels
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+pylibs/
+
+# Runtime telemetry logs & temporary files
+*.log
+.DS_Store
+.env
